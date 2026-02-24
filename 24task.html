@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .container {
+            display: grid;
+            /* We create a 4-column grid to handle the different widths */
+            grid-template-columns: repeat(4, 1fr);
+            /* Define heights for the rows */
+            grid-template-rows: repeat(3, 200px);
+            gap: 10px;
+            max-width: 900px;
+            background-color: #f0f0f0;
+            padding: 10px;
+        }
+
+        .item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Keeps images from stretching */
+            display: block;
+        }
+
+        /* Position mapping based on your photo */
+        .grapes {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+        }
+
+        .strawberries {
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+        }
+
+        .watermelon {
+            grid-column: 3 / 5;
+            grid-row: 1 / 3;
+        }
+
+        /* Spans 2 cols, 2 rows */
+        .grapefruit {
+            grid-column: 1 / 3;
+            grid-row: 2 / 3;
+        }
+
+        /* Spans 2 cols */
+        .papaya {
+            grid-column: 1 / 3;
+            grid-row: 3 / 4;
+        }
+
+        /* Spans 2 cols */
+        .pineapple {
+            grid-column: 3 / 5;
+            grid-row: 3 / 4;
+        }
+
+        /* Spans 2 cols */
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="item grapes"><img src="C:\Users\sarip\Downloads\grapes.webp" alt="Grapes"></div>
+        <div class="item strawberries"><img src="C:\Users\sarip\Downloads\strawberries.webp" alt="Strawberries"></div>
+        <div class="item watermelon"><img src="C:\Users\sarip\Downloads\Watermelon.webp" alt="Watermelon"></div>
+        <div class="item papaya"><img src="C:\Users\sarip\Downloads\papaya.jpg" alt="Papaya"></div>
+        <div class="item pineapple"><img src="C:\Users\sarip\Downloads\pineapple.jpg" alt="Pineapple"></div>
+    </div>
+
+</body>
+
+</html>
